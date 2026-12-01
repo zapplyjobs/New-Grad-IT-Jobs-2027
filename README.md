@@ -249,7 +249,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Bot Auto** | Network Engineer | Houston, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-botauto-5497230008?s=gh-new-grad-it-jobs-2027) |
+| **Bot Auto** | Network Engineer | Houston, TX | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-botauto-5497230008?s=gh-new-grad-it-jobs-2027) |
 | **SpaceX** | Network Operations Engineer (SpaceXSI/Starlink) | Memphis, TN | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8959252002?s=gh-new-grad-it-jobs-2027) |
 | **SpaceX** | Network Operations Engineer (SpaceXSI/Starlink) | Palo Alto, CA | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8959339002?s=gh-new-grad-it-jobs-2027) |
 | **Booz Allen Hamilton** | Network Engineer | Washington, DC | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254447?s=gh-new-grad-it-jobs-2027) |
