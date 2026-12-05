@@ -144,7 +144,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **University of Maryland** | IT Support Associate | University of Maryland College Park | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-umd-umcp-JR105571?s=gh-new-grad-it-jobs-2027) |
+| **University of Maryland** | IT Support Associate | University of Maryland College Park | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-umd-umcp-JR105571?s=gh-new-grad-it-jobs-2027) |
 | **GDIT** | Help Desk Technician- SWINGS - TS/SCI w/ POLY | USA CO Colorado Springs | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233294?s=gh-new-grad-it-jobs-2027) |
 | **GDIT** | Help Desk Technician III | VA Falls Church | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ229198?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Cloud Service Desk Technician | San Antonio, TX | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00198523?s=gh-new-grad-it-jobs-2027) |
