@@ -16,8 +16,8 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-192-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-66-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/IT%20Jobs-190-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-68-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-94-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -112,10 +112,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Formlabs** | Technical Support Specialist - Raleigh | Raleigh, North Carolina | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-formlabs-8495204?s=gh-new-grad-it-jobs-2027) |
-| **Formlabs** | Technical Support Specialist - Orlando | Orlando, Florida | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-formlabs-8495189?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Tier 1 - Technical Service Desk Administrator (12hrs Day Shifts) | Bethesda, MD | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199231?s=gh-new-grad-it-jobs-2027) |
-| **SAIC** | Tier Two Technical Support | Aberdeen Proving Ground, MD,... | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-saic-2619645?s=gh-new-grad-it-jobs-2027) |
 | **LexisNexis Risk Solutions** | Technical Support Specialist I | Alpharetta, GA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-relx-risksolutions-R122090?s=gh-new-grad-it-jobs-2027) |
 | **Neighborly** | Help Desk Tech | Waco, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-neighborlybrands-neighborly-JR0004201?s=gh-new-grad-it-jobs-2027) |
 | **Klaviyo** | IT Specialist | Boston, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-klaviyo-8231493003?s=gh-new-grad-it-jobs-2027) |
@@ -133,8 +130,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GDIT** | Technical Help Desk Professional | USA LA Bossier City | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233666?s=gh-new-grad-it-jobs-2027) |
 | **Axios** | Part-Time IT Support Specialist | Arlington, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-axios-8458918?s=gh-new-grad-it-jobs-2027) |
 | **Accenture Federal Services** | Service Desk Technician | Herndon, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-accenturefederalservices-4734553006?s=gh-new-grad-it-jobs-2027) |
-| **Leidos** | IT Support Specialist | Suitland, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00193613?s=gh-new-grad-it-jobs-2027) |
 | **Badger Meter** | Service Desk Technician | WI - Milwaukee | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-badgermeter-us-careersite-4742?s=gh-new-grad-it-jobs-2027) |
+| **Leidos** | IT Support Specialist | Suitland, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00193613?s=gh-new-grad-it-jobs-2027) |
 | **Nightwing** | IT Operations Support Specialist, Entry Level | VA554: 22700 Ladbrook Drive... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102301?s=gh-new-grad-it-jobs-2027) |
 | **RAVE Aerospace** | Intern - Desktop Support | Brea, California | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-raveaerospace-B0B7D8C6D4?s=gh-new-grad-it-jobs-2027) |
 | **GDIT** | Help Desk Tech - MIDS - TS/SCI w/Polygraph | USA CO Colorado Springs | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233480?s=gh-new-grad-it-jobs-2027) |
@@ -169,15 +166,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Amentum** | Network Engineer I | HI-Waimea | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177966?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Network Engineer I | Shiloh, IL | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199050?s=gh-new-grad-it-jobs-2027) |
-| **CACI** | Network Administrator – Level 2 | 1J5 WASHINGTON DC BOLLING AFB | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-324291?s=gh-new-grad-it-jobs-2027) |
+| **CACI** | Network Administrator – Level 2 | 1J5 WASHINGTON DC BOLLING AFB | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-324291?s=gh-new-grad-it-jobs-2027) |
 | **Northrop Grumman** | 2027 Network Engineer Intern - Melbourne FL | United States-Florida-Melbourne | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262633?s=gh-new-grad-it-jobs-2027) |
 | **Autodesk** | Network Engineering Professional 4 | AMER - United States -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-autodesk-1443154589763?s=gh-new-grad-it-jobs-2027) |
 | **CACI** | Network Engineers (multiple levels needed) | Springfield VA US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335571?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Implementations Network Engineer I | Shiloh, IL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00192119?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | System Network Administrator | Laurel, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00193775?s=gh-new-grad-it-jobs-2027) |
 | **OCLC** | Network Engineer Intern | Dublin, OH / Hybrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oclc-oclc-careers-R0003988?s=gh-new-grad-it-jobs-2027) |
-| **Federal Home Loan Bank of Indianapolis** | Network Engineer Intern | Indianapolis | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-fhlbi-fhlbi-careers-R630?s=gh-new-grad-it-jobs-2027) |
 | **RTX** | 2027 Network Engineering Intern | CO-COLORADO SPRINGS | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01877666?s=gh-new-grad-it-jobs-2027) |
+| **Federal Home Loan Bank of Indianapolis** | Network Engineer Intern | Indianapolis | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-fhlbi-fhlbi-careers-R630?s=gh-new-grad-it-jobs-2027) |
 | **CACI** | Network Engineer Intern - Summer 2027 | High Point, NC, US | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332843?s=gh-new-grad-it-jobs-2027) |
 | **MORSE Corp (Co-op)** | Network Engineer Graduate Co-op | Cambridge, MA | 2026-08-25 | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-morsecorpcoop-7968729003?s=gh-new-grad-it-jobs-2027) |
 
@@ -193,9 +190,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Accenture Federal Services** | Junior Cloud Administrator | Hill AFB, UT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-accenturefederalservices-4735726006?s=gh-new-grad-it-jobs-2027) |
 | **SpaceX** | Data Center Technician (TS/SCI) | Hawthorne, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8986187002?s=gh-new-grad-it-jobs-2027) |
-| **CACI** | Cloud Administrator -- AWS and Azure Cloud | Chantilly, VA, US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-334209?s=gh-new-grad-it-jobs-2027) |
+| **CACI** | Cloud Administrator -- AWS and Azure Cloud | Chantilly, VA, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-334209?s=gh-new-grad-it-jobs-2027) |
 | **CoreWeave** | Data Center Technician - Ellendale, ND | Ellendale, ND | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-coreweave-4735072006?s=gh-new-grad-it-jobs-2027) |
-| **SAIC** | Cloud Administrator | Scott Afb, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-saic-2619826?s=gh-new-grad-it-jobs-2027) |
 | **CoreWeave** | Data Center Technician - Richmond, VA | Richmond, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-coreweave-4734457006?s=gh-new-grad-it-jobs-2027) |
 | **CoreWeave** | Data Center Technician - Marble, NC | Marble, NC | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-coreweave-4733888006?s=gh-new-grad-it-jobs-2027) |
 | **AMD** | Data Center Technician | WA, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-93851?s=gh-new-grad-it-jobs-2027) |
@@ -212,12 +208,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Armadin** | Red Team Operator, Network | Remote | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-armadin-1d8d32aa-f108-402b-8769-f3f426126395?s=gh-new-grad-it-jobs-2027) |
+| **Armadin** | Red Team Operator, Network | Remote | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-armadin-1d8d32aa-f108-402b-8769-f3f426126395?s=gh-new-grad-it-jobs-2027) |
 | **Armadin** | Red Team Operator, Applications | Remote | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-armadin-3519ebc7-1a13-4ba7-96ba-3604080099c1?s=gh-new-grad-it-jobs-2027) |
 | **Jabil** | Digital Forensics and Cyber Threat Hunt Specialist | St PetersburgTampa, FL | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2475008?s=gh-new-grad-it-jobs-2027) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017471756?s=gh-new-grad-it-jobs-2027) |
-| **Eversource Energy** | IT Associate Analyst, Information Security | Berlin, CT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032861?s=gh-new-grad-it-jobs-2027) |
 | **SWBC** | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-new-grad-it-jobs-2027) |
+| **Eversource Energy** | IT Associate Analyst, Information Security | Berlin, CT | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032861?s=gh-new-grad-it-jobs-2027) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026507042?s=gh-new-grad-it-jobs-2027) |
 | **Boeing** | Cloud Platform Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026507044?s=gh-new-grad-it-jobs-2027) |
 | **SpaceX** | Supply Chain Planner, Information Technology | Memphis, TN | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8983724002?s=gh-new-grad-it-jobs-2027) |
@@ -249,8 +245,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Analog Devices** | Information Technology Intern | MA Wilmington | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269552?s=gh-new-grad-it-jobs-2027) |
 | **Thorlabs** | Summer 2027 Information Technology Internship | Jessup, Maryland | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-thorlabs-FBC565F7AF?s=gh-new-grad-it-jobs-2027) |
 | **Thorlabs** | Summer 2027 Information Technology Internship | Newton, New Jersey | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-thorlabs-29476312A1?s=gh-new-grad-it-jobs-2027) |
-| **Zoetis** | Information Technology Intern – Veterinary Medicine R&D & Commercial Genetics | Kalamazoo - Kilgore Road | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00022062?s=gh-new-grad-it-jobs-2027) |
+| **Tencent** | IT Operations Intern | California-Palo Alto | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108176?s=gh-new-grad-it-jobs-2027) |
+| **Tencent** | IT Operations Intern | Washington-Bellevue | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R107720?s=gh-new-grad-it-jobs-2027) |
 | **LPL Financial** | Intern 2027 - Cybersecurity Analyst | Fort MillCharlotte | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-lplfinancial-university-R-052919?s=gh-new-grad-it-jobs-2027) |
+| **Zoetis** | Information Technology Intern – Veterinary Medicine R&D & Commercial Genetics | Kalamazoo - Kilgore Road | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00022062?s=gh-new-grad-it-jobs-2027) |
 | **TD Synnex** | Summer 2027 Internship Program   Technical, Applied Innovation Track: • Information Technology •... | Greenville, SC | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-synnex-tdsynnexcareers-R56571?s=gh-new-grad-it-jobs-2027) |
 | **HP Inc** | Enterprise Operations Engineering Internship | Spring, Texas, United States of... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3166958?s=gh-new-grad-it-jobs-2027) |
 | **Regal Rexnord** | Information Technology Summer Intern | Grafton, Wisconsin, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-regalrexnord-careers-R26_04545?s=gh-new-grad-it-jobs-2027) |
@@ -362,7 +360,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 192 current opportunities from 94 companies**
+**🎯 190 current opportunities from 94 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
