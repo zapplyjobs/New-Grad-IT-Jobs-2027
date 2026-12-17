@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Invenergy** | System Administrator, SNOC/Service Desk | Chicago, IL | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-invenergyllc-invenergycareers-R11153?s=gh-new-grad-it-jobs-2027) |
-| **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-applovin-4723134006?s=gh-new-grad-it-jobs-2027) |
+| **Invenergy** | System Administrator, SNOC/Service Desk | Chicago, IL | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-invenergyllc-invenergycareers-R11153?s=gh-new-grad-it-jobs-2027) |
+| **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-applovin-4723134006?s=gh-new-grad-it-jobs-2027) |
 | **LLNL** | Systems Administrator | Livermore, CA | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017489886?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Systems Administrator | Mountain View, CA | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199176?s=gh-new-grad-it-jobs-2027) |
 | **Leidos** | Cloud Systems Administrator Cloud Enablement | 6314 Remote/Teleworker US | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199044?s=gh-new-grad-it-jobs-2027) |
@@ -206,7 +206,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801091?s=gh-new-grad-it-jobs-2027) |
+| **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801091?s=gh-new-grad-it-jobs-2027) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017489746?s=gh-new-grad-it-jobs-2027) |
 | **Armadin** | Red Team Operator, Network | Remote | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-armadin-1d8d32aa-f108-402b-8769-f3f426126395?s=gh-new-grad-it-jobs-2027) |
 | **Armadin** | Red Team Operator, Applications | Remote | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-armadin-3519ebc7-1a13-4ba7-96ba-3604080099c1?s=gh-new-grad-it-jobs-2027) |
