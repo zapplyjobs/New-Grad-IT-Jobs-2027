@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Torch Technologies** | System Administrator | Eglin AFB, FL | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-starfish-careers-R2059?s=gh-new-grad-it-jobs-2027) |
-| **Trinzic** | Network Systems Administrator | Kihei, Hawaii | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002272?s=gh-new-grad-it-jobs-2027) |
-| **Trinzic** | IT Systems Administrator | Kihei, Hawaii | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002271?s=gh-new-grad-it-jobs-2027) |
-| **CACI** | Tier 2 Systems Administrator | Springfield, VA, US | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-329106?s=gh-new-grad-it-jobs-2027) |
+| **Torch Technologies** | System Administrator | Eglin AFB, FL | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-starfish-careers-R2059?s=gh-new-grad-it-jobs-2027) |
+| **Trinzic** | Network Systems Administrator | Kihei, Hawaii | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002272?s=gh-new-grad-it-jobs-2027) |
+| **Trinzic** | IT Systems Administrator | Kihei, Hawaii | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002271?s=gh-new-grad-it-jobs-2027) |
+| **CACI** | Tier 2 Systems Administrator | Springfield, VA, US | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-329106?s=gh-new-grad-it-jobs-2027) |
 | **Argonne National Laboratory** | Linux/HPC System Administrator | Lemont, IL USA | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-argonne-argonne-careers-423819?s=gh-new-grad-it-jobs-2027) |
 | **Parsons** | Cloud System Administrator | MD, Annapolis Junction, R189189 | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R189189?s=gh-new-grad-it-jobs-2027) |
 | **GDIT** | System Administrator - active Top Secret required | USA DC Washington | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ224436?s=gh-new-grad-it-jobs-2027) |
@@ -121,8 +121,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **KION Group** | IT Support Specialist | Summerville, SC, United States | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100482?s=gh-new-grad-it-jobs-2027) |
-| **Amentum** | Technical Support Specialist | FL-Altoona | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177777?s=gh-new-grad-it-jobs-2027) |
+| **KION Group** | IT Support Specialist | Summerville, SC, United States | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100482?s=gh-new-grad-it-jobs-2027) |
+| **Amentum** | Technical Support Specialist | FL-Altoona | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177777?s=gh-new-grad-it-jobs-2027) |
 | **Amentum** | Technical Support Specialist | CA-San Clemente | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177859?s=gh-new-grad-it-jobs-2027) |
 | **Amentum** | Technical Support Specialist | CA-San Clemente | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177860?s=gh-new-grad-it-jobs-2027) |
 | **GDIT** | Service Desk Administrator | USA NC Fort Bragg | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ233921?s=gh-new-grad-it-jobs-2027) |
@@ -219,8 +219,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-regalrexnord-careers-R26_06650?s=gh-new-grad-it-jobs-2027) |
-| **Trinzic** | Database Administrator | Kihei, Hawaii | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002273?s=gh-new-grad-it-jobs-2027) |
+| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-regalrexnord-careers-R26_06650?s=gh-new-grad-it-jobs-2027) |
+| **Trinzic** | Database Administrator | Kihei, Hawaii | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trinzic-trinzic-careers-R3002273?s=gh-new-grad-it-jobs-2027) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-331282?s=gh-new-grad-it-jobs-2027) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-llnl-3743990017489746?s=gh-new-grad-it-jobs-2027) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801091?s=gh-new-grad-it-jobs-2027) |
