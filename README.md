@@ -114,10 +114,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **KION Group** | IT Support Specialist | Summerville, SC, United States | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
-| **Amentum** | Technical Support Specialist | FL-Altoona | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Altoona/Technical-Support-Specialist_R0177777?utm_source=zapply) |
-| **Amentum** | IT Support Technician | CA-Camarillo | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician--Temporary-_R0176655?utm_source=zapply) |
-| **Amentum** | IT Support Technician | CA-Camarillo | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician_R0178705?utm_source=zapply) |
+| **KION Group** | IT Support Specialist | Summerville, SC, United States | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
+| **Amentum** | Technical Support Specialist | FL-Altoona | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Altoona/Technical-Support-Specialist_R0177777?utm_source=zapply) |
+| **Amentum** | IT Support Technician | CA-Camarillo | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician--Temporary-_R0176655?utm_source=zapply) |
+| **Amentum** | IT Support Technician | CA-Camarillo | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician_R0178705?utm_source=zapply) |
 | **GDIT** | Service Desk Administrator | USA NC Fort Bragg | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Service-Desk-Administrator_RQ233921-1?utm_source=zapply) |
 | **Atlantic Health System** | IT Support Technician I Per Diem | Morristown, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34422?utm_source=zapply) |
 | **Leidos** | Computer Support Specialist | Suitland, MD | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Suitland-MD/Computer-Support-Specialist_R-00199270?utm_source=zapply) |
@@ -209,8 +209,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
-| **CME Group** | Cyber Defense Analyst I | Chicago | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
+| **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
+| **CME Group** | Cyber Defense Analyst I | Chicago | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/XMLNAME-1_331282?utm_source=zapply) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091?utm_source=zapply) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489746?utm_source=zapply) |
