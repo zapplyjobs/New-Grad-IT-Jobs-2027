@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Booz Allen Hamilton** | System Administrator | Belcamp, MD | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Belcamp-MD/System-Integrator_R0255478?utm_source=zapply) |
-| **SAIC** | System Administrator | Scott Afb, IL, United States | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
+| **Booz Allen Hamilton** | System Administrator | Belcamp, MD | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Belcamp-MD/System-Integrator_R0255478?utm_source=zapply) |
+| **SAIC** | System Administrator | Scott Afb, IL, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
 | **Oracle** | System Administrator 2-IT | Kansas City, MO, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330?utm_source=zapply) |
 | **General Atomics** | SIL System Administrator Specialist | Poway, California | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
 | **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
@@ -112,9 +112,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
+| **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
 | **Amentum** | Technical Support Specialist | FL-Altoona | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Altoona/Technical-Support-Specialist_R0178830?utm_source=zapply) |
-| **SAIC** | Service Desk Technician | Adelphi, MD, United States | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
+| **SAIC** | Service Desk Technician | Adelphi, MD, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
 | **KION Group** | IT Support Specialist | Summerville, SC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
 | **GDIT** | Service Desk Administrator | USA NC Fort Bragg | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Service-Desk-Administrator_RQ233921-1?utm_source=zapply) |
 | **Amentum** | IT Support Technician | CA-Camarillo | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician--Temporary-_R0176655?utm_source=zapply) |
@@ -210,8 +210,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CME Group** | Cyber Defense Analyst I | Chicago | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
-| **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
+| **CME Group** | Cyber Defense Analyst I | Chicago | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
+| **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
 | **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/XMLNAME-1_331282?utm_source=zapply) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489746?utm_source=zapply) |
