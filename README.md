@@ -111,7 +111,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
+| **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
 | **KION Group** | IT Support Specialist | Summerville, SC, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
 | **SAIC** | Service Desk Technician | Adelphi, MD, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
 | **GDIT** | Service Desk Administrator | USA NC Fort Bragg | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Service-Desk-Administrator_RQ233921-1?utm_source=zapply) |
@@ -206,7 +206,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CME Group** | Cyber Defense Analyst I | Chicago | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
+| **CME Group** | Cyber Defense Analyst I | Chicago | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
 | **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
 | **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/XMLNAME-1_331282?utm_source=zapply) |
