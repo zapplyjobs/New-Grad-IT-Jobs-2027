@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-183-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-67-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
-  <img src="https://img.shields.io/badge/Companies-91-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/IT%20Jobs-184-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-68-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/Companies-92-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -67,8 +67,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Booz Allen Hamilton** | System Administrator | Belcamp, MD | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Belcamp-MD/System-Integrator_R0255478?utm_source=zapply) |
 | **SAIC** | System Administrator | Scott Afb, IL, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
-| **General Atomics** | SIL System Administrator Specialist | Poway, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
 | **Oracle** | System Administrator 2-IT | Kansas City, MO, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330?utm_source=zapply) |
+| **General Atomics** | SIL System Administrator Specialist | Poway, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
 | **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
 | **LLNL** | Systems Administrator | Livermore, CA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489886?utm_source=zapply) |
 | **Invenergy** | System Administrator, SNOC/Service Desk | Chicago, IL | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/System-Administrator--SNOC-Service-Desk_R11153-1?utm_source=zapply) |
@@ -243,6 +243,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **General Atomics** | Intern - Information Technology Systems | San Diego, California | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234629&utm_source=zapply) |
 | **State Street** | Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Desktop-Engineering-Associate-Intern---Full-time-Internship--Jan---June-2027-_R-801463?utm_source=zapply) |
 | **Hitachi** | Information Technology Internship | Holland, Michigan, United States | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887?utm_source=zapply) |
+| **The Toro Company** | Information Technology Unified Communications Intern - The Toro Company | Bloomington, MN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713?utm_source=zapply) |
 | **Zoetis** | Information Technology Intern – Veterinary Medicine R&D & Commercial Genetics | Kalamazoo - Kilgore Road | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Kilgore-Road/Information-Technology-Intern---Veterinary-Medicine-R-D---Commercial-Genetics_JR00022062-2?utm_source=zapply) |
 | **LPL Financial** | Intern 2027 - Cybersecurity Analyst | Fort MillCharlotte | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919?utm_source=zapply) |
 | **Campbell Soup Company** | Information Technology Internship Program - Summer 2027 | USA - NJ - Camden | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193?utm_source=zapply) |
@@ -359,7 +360,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 183 current opportunities from 91 companies**
+**🎯 184 current opportunities from 92 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
