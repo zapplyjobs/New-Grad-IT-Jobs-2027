@@ -211,7 +211,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | Power Platform Consultant | VA, McLean | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
+| **Guidehouse** | Power Platform Consultant | VA, McLean | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
 | **CME Group** | Cyber Defense Analyst I | Chicago | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
 | **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
 | **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
