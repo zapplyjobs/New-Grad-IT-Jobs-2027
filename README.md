@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Raymond James Financial** | Automation System Administrator | Saint Petersburg, Florida -... | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Automation-System-Administrator_R-0014336?utm_source=zapply) |
+| **Raymond James Financial** | Automation System Administrator | Saint Petersburg, Florida -... | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Automation-System-Administrator_R-0014336?utm_source=zapply) |
 | **TSC** | Systems Administrator - Skillbridge | Huntsville, AL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Administrator---Skillbridge_JR3024?utm_source=zapply) |
 | **Oracle** | System Administrator 1-IT | Kansas City, MO, United States | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981?utm_source=zapply) |
 | **SAIC** | Storage Systems Administrator - SSB Watch | Fairfield, PA, United States | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619235?utm_source=zapply) |
