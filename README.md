@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-183-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-68-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
-  <img src="https://img.shields.io/badge/Companies-91-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/IT%20Jobs-180-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-65-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/Companies-89-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,9 +66,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Booz Allen Hamilton** | System Administrator | Belcamp, MD | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Belcamp-MD/System-Integrator_R0255478?utm_source=zapply) |
-| **SAIC** | System Administrator | Scott Afb, IL, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
-| **General Atomics** | SIL System Administrator Specialist | Poway, California | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
-| **Oracle** | System Administrator 2-IT | Kansas City, MO, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330?utm_source=zapply) |
+| **SAIC** | System Administrator | Scott Afb, IL, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
+| **General Atomics** | SIL System Administrator Specialist | Poway, California | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
+| **Oracle** | System Administrator 2-IT | Kansas City, MO, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330?utm_source=zapply) |
 | **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
 | **Invenergy** | System Administrator, SNOC/Service Desk | Chicago, IL | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/System-Administrator--SNOC-Service-Desk_R11153-1?utm_source=zapply) |
 | **LLNL** | Systems Administrator | Livermore, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489886?utm_source=zapply) |
@@ -82,9 +82,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Stanley Black & Decker** | Systems Administrator Customer Service | Towson MD United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Systems-Administrator-Customer-Service_REQ-1000053978?utm_source=zapply) |
 | **Leidos** | Linux Systems Administrator | Fort Meade, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Meade-MD/Linux-Systems-Administrator_R-00198644?utm_source=zapply) |
 | **Sigma Defense** | 1742 - Junior System Administrator | Wahiawa, Hawaii | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://sigmadefense.workable.com/jobs/C2BD9E157C?utm_source=zapply) |
+| **Carnegie Mellon University** | Mac Systems Administrator | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Mac-Systems-Administrator_2025314?utm_source=zapply) |
 | **Carnegie Mellon SEI** | Mac Systems Administrator | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Mac-Systems-Administrator_2025314-1?utm_source=zapply) |
 | **Leidos** | Windows System Administrator | Fort Meade, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Meade-MD/Windows-System-Administrator_R-00196100?utm_source=zapply) |
-| **Carnegie Mellon University** | Mac Systems Administrator | Pittsburgh, PA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Mac-Systems-Administrator_2025314?utm_source=zapply) |
 | **Hudl** | Order Management System Administrator | Lincoln, NE, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8444974?utm_source=zapply) |
 | **SpaceX** | IT Systems Administrator | Cape Canaveral, FL | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8970044002?gh_jid=8970044002&utm_source=zapply) |
 | **RTX** | System Administrator Intern (Summer 2027) | RI-MIDDLETOWN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/System-Administrator-Intern--Summer-2027-_01879679?utm_source=zapply) |
@@ -111,12 +111,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
-| **SAIC** | Service Desk Technician | Adelphi, MD, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
+| **SAIC** | Service Desk Technician | Adelphi, MD, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
 | **KION Group** | IT Support Specialist | Summerville, SC, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
 | **Amentum** | IT Support Technician | CA-Camarillo | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician--Temporary-_R0176655?utm_source=zapply) |
 | **Amentum** | IT Support Technician | CA-Camarillo | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician_R0178705?utm_source=zapply) |
 | **GDIT** | Service Desk Administrator | USA NC Fort Bragg | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Service-Desk-Administrator_RQ233921-1?utm_source=zapply) |
-| **Atlantic Health System** | IT Support Technician I Per Diem | Morristown, NJ, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34422?utm_source=zapply) |
+| **Atlantic Health System** | IT Support Technician I Per Diem | Morristown, NJ, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34422?utm_source=zapply) |
 | **Leidos** | Computer Support Specialist | Suitland, MD | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Suitland-MD/Computer-Support-Specialist_R-00199270?utm_source=zapply) |
 | **Neighborly** | Help Desk Tech | Waco, TX | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://neighborlybrands.wd1.myworkdayjobs.com/neighborly/job/Waco-TX/Help-Desk-Tech_JR0004201?utm_source=zapply) |
 | **Klaviyo** | IT Specialist | Boston, MA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003&utm_source=zapply) |
@@ -129,13 +129,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Service Desk Technician | Arlington, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Service-Desk-Technician_R-00198742?utm_source=zapply) |
 | **GDIT** | Service Desk - TS/SCI W/ POLY | USA DC Washington | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-DC-Washington/Service-Desk---TS-SCI-W--POLY_RQ233735-1?utm_source=zapply) |
 | **SAIC** | Helpdesk Service Specialist | Scott Afb, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619830?utm_source=zapply) |
+| **Nightwing** | IT Operations Support Specialist, Entry Level | VA554: 22700 Ladbrook Drive... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://nwis.wd12.myworkdayjobs.com/NW/job/VA554-22700-Ladbrook-Drive-Northwoods-Sterling-VA/IT-Operations-Support-Specialist--Entry-Level_JR102301?utm_source=zapply) |
+| **Leidos** | IT Support Specialist | Suitland, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Suitland-MD/Computer-Support-Specialist_R-00193613-1?utm_source=zapply) |
 | **Badger Meter** | Service Desk Technician | WI - Milwaukee | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Service-Desk-Technician_4742?utm_source=zapply) |
 | **GDIT** | Technical Help Desk Professional | USA LA Bossier City | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Technical-Help-Desk-Professional_RQ233666?utm_source=zapply) |
 | **Axios** | Part-Time IT Support Specialist | Arlington, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axios/jobs/8458918?utm_source=zapply) |
 | **Accenture Federal Services** | Service Desk Technician | Herndon, VA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4734553006?gh_jid=4734553006&utm_source=zapply) |
-| **Nightwing** | IT Operations Support Specialist, Entry Level | VA554: 22700 Ladbrook Drive... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://nwis.wd12.myworkdayjobs.com/NW/job/VA554-22700-Ladbrook-Drive-Northwoods-Sterling-VA/IT-Operations-Support-Specialist--Entry-Level_JR102301?utm_source=zapply) |
-| **Leidos** | IT Support Specialist | Suitland, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Suitland-MD/Computer-Support-Specialist_R-00193613-1?utm_source=zapply) |
-| **RAVE Aerospace** | Intern - Desktop Support | Brea, California | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://raveaerospace.workable.com/jobs/B0B7D8C6D4?utm_source=zapply) |
+| **RAVE Aerospace** | Intern - Desktop Support | Brea, California | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://raveaerospace.workable.com/jobs/B0B7D8C6D4?utm_source=zapply) |
 | **SpaceX** | IT Support Technician | Redmond, WA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8969965002?gh_jid=8969965002&utm_source=zapply) |
 | **Sony Interactive Entertainment** | IT Support Specialist (Contract) | CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6277269004?utm_source=zapply) |
 | **Accenture Federal Services** | Cloud Support Specialist | Suitland, MD | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006&utm_source=zapply) |
@@ -207,9 +207,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | Power Platform Consultant | VA, McLean | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
+| **Guidehouse** | Power Platform Consultant | VA, McLean | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
 | **CME Group** | Cyber Defense Analyst I | Chicago | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
-| **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
+| **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
 | **Regal Rexnord** | Information Technology Co-Op | Lincoln, Missouri, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650?utm_source=zapply) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/XMLNAME-1_331282?utm_source=zapply) |
 | **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091?utm_source=zapply) |
@@ -230,11 +230,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Supply Chain Planner, Information Technology | Cape Canaveral, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8978838002?gh_jid=8978838002&utm_source=zapply) |
 | **Eaton** | Database Administrator Specialist | Beachwood, Ohio, USA, 44122 | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687239143998?utm_source=zapply) |
 | **DataCamp** | Curriculum Manager - Microsoft Power Platform & Copilot | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/datacamp/jobs/8457089?utm_source=zapply) |
-| **Credence** | Information Technology Specialist CROWS - 7.50 | WPAFB, Ohio | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://credence.workable.com/jobs/53DE11E7F6?utm_source=zapply) |
-| **BAE Systems** | Systems Admin I - Closed Area Hot Seat | Nashua, New Hampshire | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/133062BR/Systems-Admin-I-Closed-Area-Hot-Seat?utm_source=zapply) |
-| **Planate Management Group** | IT Operations Intern (Orlando, FL) | St. Petersburg, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jl?utm_source=zapply) |
-| **Planate Management Group** | IT Operations Intern (Orlando, FL) | Florida City, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jt?utm_source=zapply) |
-| **Planate Management Group** | IT Operations Intern (Orlando, FL) | Tampa, Florida | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jo?utm_source=zapply) |
+| **Planate Management Group** | IT Operations Intern (Orlando, FL) | St. Petersburg, Florida | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jl?utm_source=zapply) |
+| **Planate Management Group** | IT Operations Intern (Orlando, FL) | Florida City, Florida | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jt?utm_source=zapply) |
+| **Planate Management Group** | IT Operations Intern (Orlando, FL) | Tampa, Florida | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0z4jo?utm_source=zapply) |
 | **BAE Systems** | Database Administrator | Annapolis Junction, Maryland | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129221BR/Database-Administrator?utm_source=zapply) |
 | **Amazon** | Robotics - System Admin Engineer Intern 2027 | Austin, TX | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027?utm_source=zapply) |
 | **RaceTrac** | IT Operations Intern | 200 Galleria Parkway SE Suite... | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/IT-Operations-Intern_R10021037?utm_source=zapply) |
@@ -244,7 +242,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **State Street** | Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Desktop-Engineering-Associate-Intern---Full-time-Internship--Jan---June-2027-_R-801463?utm_source=zapply) |
 | **Hitachi** | Information Technology Internship | Holland, Michigan, United States | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887?utm_source=zapply) |
 | **LPL Financial** | Intern 2027 - Cybersecurity Analyst | Fort MillCharlotte | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919?utm_source=zapply) |
-| **Uline** | Database Administrator Internship - Summer 2027 | Pleasant Prairie, WI | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Database-Administrator-Internship---Summer-2027_R268538?utm_source=zapply) |
 | **HP Inc** | Enterprise Operations Engineering Internship | Spring, Texas, United States of... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Engineering-Internship_3166958-1?utm_source=zapply) |
 | **TD Synnex** | Summer 2027 Internship Program   Technical, Applied Innovation Track: • Information Technology •... | Greenville, SC | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571?utm_source=zapply) |
 | **Analog Devices** | Information Technology Intern | MA Wilmington | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552?utm_source=zapply) |
@@ -358,7 +355,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 183 current opportunities from 91 companies**
+**🎯 180 current opportunities from 89 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
@@ -383,6 +380,6 @@ Questions or a different use? Open an issue. We say yes more often than not.
 
 ---
 
-**Last Updated**: December 20, 2026
+**Last Updated**: December 21, 2026
 
 </div>
