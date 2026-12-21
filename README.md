@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Raymond James Financial** | Automation System Administrator | Saint Petersburg, Florida -... | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Automation-System-Administrator_R-0014336?utm_source=zapply) |
+| **Raymond James Financial** | Automation System Administrator | Saint Petersburg, Florida -... | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Automation-System-Administrator_R-0014336?utm_source=zapply) |
 | **TSC** | Systems Administrator - Skillbridge | Huntsville, AL | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Administrator---Skillbridge_JR3024?utm_source=zapply) |
 | **Oracle** | System Administrator 1-IT | Kansas City, MO, United States | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981?utm_source=zapply) |
 | **SAIC** | Storage Systems Administrator - SSB Watch | Fairfield, PA, United States | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619235?utm_source=zapply) |
@@ -73,7 +73,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SAIC** | System Administrator | Scott Afb, IL, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
 | **General Atomics** | SIL System Administrator Specialist | Poway, California | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
 | **Oracle** | System Administrator 2-IT | Kansas City, MO, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330?utm_source=zapply) |
-| **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
+| **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
 | **Invenergy** | System Administrator, SNOC/Service Desk | Chicago, IL | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/System-Administrator--SNOC-Service-Desk_R11153-1?utm_source=zapply) |
 | **LLNL** | Systems Administrator | Livermore, CA | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489886?utm_source=zapply) |
 | **Hadrian** | Systems Administrator | Los Angeles, CA | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b?utm_source=zapply) |
@@ -205,7 +205,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CACI** | Red Team Operator | Remote | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Red-Team-Operator_335939?utm_source=zapply) |
+| **CACI** | Red Team Operator | Remote | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Red-Team-Operator_335939?utm_source=zapply) |
 | **LabCorp** | Database Administrator | NC Durham 10 Moore Drive | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---NC---Durham---10-Moore-Drive/Database-Administrator_2642647?utm_source=zapply) |
 | **Guidehouse** | Power Platform Consultant | VA, McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
 | **CME Group** | Cyber Defense Analyst I | Chicago | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
