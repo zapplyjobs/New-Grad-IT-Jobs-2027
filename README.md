@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-199-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-88-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
-  <img src="https://img.shields.io/badge/Companies-103-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/IT%20Jobs-202-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-91-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/Companies-104-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Carnegie Mellon University** | Special Programs Systems Administrator | Pittsburgh, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Special-Programs-Systems-Administrator_2025523?utm_source=zapply) |
 | **Carnegie Mellon SEI** | Special Programs Systems Administrator | Pittsburgh, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Special-Programs-Systems-Administrator_2025523-1?utm_source=zapply) |
+| **Carnegie Mellon University** | Special Programs Systems Administrator | Pittsburgh, PA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Special-Programs-Systems-Administrator_2025523?utm_source=zapply) |
 | **Leidos** | Access Management Infrastructure Engineer-Junior | 6314 Remote/Teleworker US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Access-Management-Infrastructure-Engineer-Junior_R-00197515?utm_source=zapply) |
 | **Sigma Defense** | 1742 - Junior System Administrator | Wahiawa, Hawaii | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://sigmadefense.workable.com/jobs/C2BD9E157C?utm_source=zapply) |
 | **SAIC** | Systems Administrator | Scott Afb, IL, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620181?utm_source=zapply) |
@@ -113,12 +113,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Per Scholas** | Instructional Assistant (IT Support) | Newark, New Jersey, United States | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/perscholashires/jobs/4737473006?utm_source=zapply) |
-| **Becton Dickinson** | Technical Support Specialist 2 | Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA---Texas/Technical-Support-Specialist-2_R-562130-1?utm_source=zapply) |
 | **GDIT** | Service Desk - TS/SCI W/ POLY | USA DC Washington | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-DC-Washington/Service-Desk---TS-SCI-W--POLY_RQ233735-1?utm_source=zapply) |
+| **Becton Dickinson** | Technical Support Specialist 2 | Texas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA---Texas/Technical-Support-Specialist-2_R-562130-1?utm_source=zapply) |
 | **Fresenius Medical Care** | IT Support Operator | Baja California, Tijuana, MEX | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Baja-California-Tijuana-MEX/IT-Support-Operator_R0274429?utm_source=zapply) |
 | **LG Electronics** | IT Help Desk Specialist | Huntsville, AL | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/lgelectronics/jobs/5517545008?utm_source=zapply) |
+| **GDIT** | Information Technology Support Specialist - (TS/SCI /w poly) | USA MD Annapolis Junction | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Information-Technology-Support-Specialist----TS-SCI--w-poly-_RQ234420?utm_source=zapply) |
 | **GDIT** | Service Desk Specialist DAYS with TS/SCI W/POLY | USA MD Annapolis Junction | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Service-Desk-Specialist-DAYS-with-TS-SCI-W-POLY_RQ234204-1?utm_source=zapply) |
-| **GDIT** | Help Desk Technician - (Sun-Th 2200-0600) TS/SCI W/ POLY | USA MD Annapolis Junction | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Annapolis-Junction/Help-Desk-Technician----Sun-Th-2200-0600--TS-SCI-W--POLY_RQ234207-1?utm_source=zapply) |
 | **Sysco** | Associate Analyst, Service Desk Support - GSC - US | Sysco Corporate | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Corporate/Associate-Analyst--Service-Desk-Support---GSC---US_R279719?utm_source=zapply) |
 | **Astranis** | IT Support Technician Associate (Summer 2027) | San Francisco | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4716173006?utm_source=zapply) |
 | **SAIC** | Service Desk Technician | Adelphi, MD, United States | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
@@ -168,9 +168,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Network Engineer I | Shiloh, IL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Shiloh-IL/Network-Engineer-I_R-00199050?utm_source=zapply) |
 | **CACI** | Network Administrator – Level 2 | 1J5 WASHINGTON DC BOLLING AFB | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/1J5-WASHINGTON-DC-BOLLING-AFB/Network-Administrator---Level-2_324291?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Network Engineer Intern - Melbourne FL | United States-Florida-Melbourne | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Network-Engineer-Intern---Melbourne-FL_R10262633?utm_source=zapply) |
+| **RTX** | 2027 Network Engineering Intern | CO-COLORADO SPRINGS | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-COLORADO-SPRINGS-9970-CUST--9970-Federal-Dr--FEDERAL-External-Site/XMLNAME-2027-Network-Engineering-Intern_01877666?utm_source=zapply) |
 | **Federal Home Loan Bank of Indianapolis** | Network Engineer Intern | Indianapolis | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630?utm_source=zapply) |
 | **Sierra Nevada Corporation** | Network Engineer Intern (Summer 2027) | Hagerstown, MD | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232?utm_source=zapply) |
-| **RTX** | 2027 Network Engineering Intern | CO-COLORADO SPRINGS | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-COLORADO-SPRINGS-9970-CUST--9970-Federal-Dr--FEDERAL-External-Site/XMLNAME-2027-Network-Engineering-Intern_01877666?utm_source=zapply) |
 | **CACI** | Network Engineer Intern - Summer 2027 | High Point, NC, US | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/High-Point-NC-US/Network-Engineer-Intern---Summer-2027_332843?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -205,18 +205,21 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply) |
+| **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091?utm_source=zapply) |
+| **Booz Allen Hamilton** | Cyber Threat Specialist | Peterson AFB, CO | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Peterson-AFB-CO/Cyber-Threat-Specialist_R0255879?utm_source=zapply) |
+| **Booz Allen Hamilton** | Red Team Penetration Tester | McLean, VA | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Red-Team-Penetration-Tester_R0255847?utm_source=zapply) |
+| **LLNL** | Mission Partner Sites IT Operations Associate  - ACTIVE SECURITY CLEARANCE REQUIRED | Livermore, CA | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017609516?utm_source=zapply) |
+| **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply) |
 | **SAIC** | Cybersecurity Specialist | Quantico, VA, United States | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620234?utm_source=zapply) |
 | **Tesla** | Internship, Security Analyst, Security & Intelligence (Summer 2027) | AUSTIN, TX, United States | First seen 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293230?utm_source=zapply) |
-| **LLNL** | Mission Partner Sites IT Operations Associate  - ACTIVE SECURITY CLEARANCE REQUIRED | Livermore, CA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017597216?utm_source=zapply) |
 | **Western Digital** | Summer 2027 Internship - Information Technology | San Jose, CA | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WesternDigital/744000168625309?utm_source=zapply) |
 | **VetsEZ** | Junior ICAM Engineer (Remote Opportunity) | Charleston, South Carolina | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://vetsez.breezy.hr/p/113ee8247ef301-junior-icam-engineer-remote-opportunity?utm_source=zapply) |
-| **CME Group** | Cyber Defense Analyst I | Chicago | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
-| **Uline** | Database Administrator Internship - Summer 2027 | Pleasant Prairie, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Database-Administrator-Internship---Summer-2027_R268538?utm_source=zapply) |
-| **CACI** | Junior Cyber Security Engineer | Colorado Springs, CO, US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=zapply) |
 | **Boeing** | Information Technology Manager | USA - Herndon, VA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Herndon-VA/Information-Technology-Manager_JR2026530300-1?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
 | **Boeing** | Cloud Platform Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Platform-Administrator--Mid-Level--Senior-or-Lead-_JR2026507044?utm_source=zapply) |
+| **CME Group** | Cyber Defense Analyst I | Chicago | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073?utm_source=zapply) |
+| **Uline** | Database Administrator Internship - Summer 2027 | Pleasant Prairie, WI | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Database-Administrator-Internship---Summer-2027_R268538?utm_source=zapply) |
+| **CACI** | Junior Cyber Security Engineer | Colorado Springs, CO, US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=zapply) |
 | **Unisys** | Associate Systems Admin | Remote, PA, United States of... | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/Associate-Systems-Admin_REQ577620?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Application Administrator | Richmond, Virginia, USA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Application-Administrator_R-01369675?utm_source=zapply) |
 | **SAIC** | Cloud Platform Administrator | San Diego, CA, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620263?utm_source=zapply) |
@@ -231,7 +234,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Microsoft** | Cyber Security Threat Hunter - Incident Response | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138979?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Network | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/1d8d32aa-f108-402b-8769-f3f426126395?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Applications | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
-| **State Street** | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091?utm_source=zapply) |
 | **University of Texas at Austin** | Junior Security Analyst | PICKLE RESEARCH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Junior-Security-Analyst_R_00050413?utm_source=zapply) |
 | **Jabil** | Digital Forensics and Cyber Threat Hunt Specialist | St PetersburgTampa, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Digital-Forensics-and-Cyber-Threat-Hunt-Specialist_J2475008?utm_source=zapply) |
 | **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
@@ -258,6 +260,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **General Atomics** | Intern - Information Technology Systems | San Diego, California | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234629&utm_source=zapply) |
 | **Hitachi** | Information Technology Internship | Holland, Michigan, United States | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887?utm_source=zapply) |
 | **State Street** | Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Desktop-Engineering-Associate-Intern---Full-time-Internship--Jan---June-2027-_R-801463?utm_source=zapply) |
+| **Allison Transmission** | IT Security Analyst Internship - Summer 2027 | Indianapolis, IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295?utm_source=zapply) |
 | **Campbell Soup Company** | Information Technology Internship Program - Summer 2027 | USA - NJ - Camden | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193?utm_source=zapply) |
 | **The Toro Company** | Information Technology Unified Communications Intern - The Toro Company | Bloomington, MN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713?utm_source=zapply) |
 | **Monolithic Power Systems** | Security Analyst Intern | San Jose, CA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1?utm_source=zapply) |
@@ -376,7 +379,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 199 current opportunities from 103 companies**
+**🎯 202 current opportunities from 104 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
