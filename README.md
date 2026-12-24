@@ -188,7 +188,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|----------|
 | **Vultr** | Data Center Technician (East Wenatchee, WA) | Wenatchee Data | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d2d6fe00-9377-420f-9e4a-6e7f16768011?utm_source=zapply) |
 | **Vultr** | Data Center Technician (Piscataway, NJ) | Piscataway, NJ | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/09ecce69-d7e4-444b-8926-270c762c3bfd?utm_source=zapply) |
-| **Vultr** | Data Center Technician (Kansas City) | Kansas City, MO | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d82021a2-23fb-4a03-9478-2b29fb588ddc?utm_source=zapply) |
+| **Vultr** | Data Center Technician (Kansas City) | Kansas City, MO | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d82021a2-23fb-4a03-9478-2b29fb588ddc?utm_source=zapply) |
 | **CoreWeave** | Data Center Technician - Cincinnati, OH | Cincinnati, OH | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4738259006=&board=coreweave&gh_jid=4738259006&utm_source=zapply) |
 | **Accenture Federal Services** | Junior Cloud Administrator | Hill AFB, UT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006&utm_source=zapply) |
 | **SpaceX** | Data Center Technician (TS/SCI) | Hawthorne, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002&utm_source=zapply) |
