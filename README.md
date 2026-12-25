@@ -213,8 +213,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Tesla** | Internship, Product Support Engineer, Service Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292388?utm_source=zapply) |
-| **Tesla** | Internship, Product Support Engineer, Service Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292179?utm_source=zapply) |
+| **Tesla** | Internship, Product Support Engineer, Service Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292388?utm_source=zapply) |
+| **Tesla** | Internship, Product Support Engineer, Service Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292179?utm_source=zapply) |
 | **Parsons** | IT Project Manager - HRIS Implementation - Gateway HTP Project | NY, New York, R186253 | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/IT-Project-Manager---HRIS-Implementation---Gateway-HTP-Project_R186253?utm_source=zapply) |
 | **Parsons** | PMIS / IT Admin Support | NY, Syracuse, R185957 | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-Syracuse/PMIS---IT-Admin-Support_R185957?utm_source=zapply) |
 | **Cummins** | Information Technology Summer Internship Positions | Columbus, IN, United States | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402?utm_source=zapply) |
