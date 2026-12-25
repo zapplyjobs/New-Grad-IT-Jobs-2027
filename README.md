@@ -16,8 +16,8 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-214-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-102-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/IT%20Jobs-213-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-101-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-115-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -251,14 +251,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Armadin** | Red Team Operator, Network | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/1d8d32aa-f108-402b-8769-f3f426126395?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Applications | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
 | **University of Texas at Austin** | Junior Security Analyst | PICKLE RESEARCH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Junior-Security-Analyst_R_00050413?utm_source=zapply) |
-| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **Jabil** | Digital Forensics and Cyber Threat Hunt Specialist | St PetersburgTampa, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Digital-Forensics-and-Cyber-Threat-Hunt-Specialist_J2475008?utm_source=zapply) |
+| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **Microsoft** | Technology Consultant , Cyber Security - CTJ - TS/SCI | Springfield, Virginia, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557075496?utm_source=zapply) |
 | **Amentum** | Cyber Security Engineer I | CO Grand Junction | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Grand-Junction/Cyber-Security-Engineer-I_R0177625?utm_source=zapply) |
 | **SWBC** | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917-1?utm_source=zapply) |
 | **SpaceX** | Supply Chain Planner, Information Technology | Memphis, TN | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8983724002?gh_jid=8983724002&utm_source=zapply) |
 | **Franklin Electric** | Summer 2027 - IT Operations Intern | Fort Wayne, Indiana | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://franklin-electric.pinpointhq.com/en/postings/00f157b2-8269-440b-b675-fd03a04c0b23?utm_source=zapply) |
-| **Booz Allen Hamilton** | Cybersecurity Test Engineer, Junior | Rome, NY | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Test-Engineer--Junior_R0255157?utm_source=zapply) |
 | **Atlantic Health System** | Information Technology Support Tech Intern | Morristown, NJ, United States | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35115?utm_source=zapply) |
 | **SpaceX** | Supply Chain Planner, Information Technology | Cape Canaveral, FL | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8978838002?gh_jid=8978838002&utm_source=zapply) |
 | **Lockheed Martin** | IT Project Engineer- Intern | Cape Canaveral, FL | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477972606?utm_source=zapply) |
@@ -396,7 +395,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 214 current opportunities from 115 companies**
+**🎯 213 current opportunities from 115 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
