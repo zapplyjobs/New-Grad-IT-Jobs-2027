@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-215-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-102-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
-  <img src="https://img.shields.io/badge/Companies-115-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/IT%20Jobs-217-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-104-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/Companies-116-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -113,9 +113,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Booz Allen Hamilton** | IT Specialist | Beale AFB, CA | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beale-AFB-CA/IT-Specialist_R0255986?utm_source=zapply) |
-| **GDIT** | Help Desk Tech - DAYS - TS/SCI w/Polygraph | USA CO Colorado Springs | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1?utm_source=zapply) |
-| **Geotab** | Technical Support Specialist - Bilingual Spanish | Atlanta, Georgia - USA | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514011008?utm_source=zapply) |
+| **Booz Allen Hamilton** | IT Specialist | Beale AFB, CA | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beale-AFB-CA/IT-Specialist_R0255986?utm_source=zapply) |
+| **GDIT** | Help Desk Tech - DAYS - TS/SCI w/Polygraph | USA CO Colorado Springs | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1?utm_source=zapply) |
+| **Geotab** | Technical Support Specialist - Bilingual Spanish | Atlanta, Georgia - USA | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514011008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Atlanta, Georgia - USA | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514029008?utm_source=zapply) |
 | **Aalyria** | IT Support Specialist | Washington, DC | First seen 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6?utm_source=zapply) |
 | **GDIT** | Technical Help Desk Professional | USA LA Bossier City | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Technical-Help-Desk-Professional_RQ233666?utm_source=zapply) |
@@ -235,6 +235,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Thermo Fisher Scientific** | Application Administrator | Richmond, Virginia, USA | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Richmond-Virginia-USA/Application-Administrator_R-01369675?utm_source=zapply) |
 | **CACI** | Junior Cyber Security Engineer | Colorado Springs, CO, US | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=zapply) |
 | **VetsEZ** | Junior ICAM Engineer (Remote Opportunity) | Charleston, South Carolina | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://vetsez.breezy.hr/p/113ee8247ef301-junior-icam-engineer-remote-opportunity?utm_source=zapply) |
+| **Vertiv** | IT Project Specialist (Associate) – ERP & Manufacturing | Westerville, OH, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284744?utm_source=zapply) |
+| **Vertiv** | IT Project Manager – ERP & Manufacturing | Westerville, OH, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285457?utm_source=zapply) |
 | **SAIC** | Cloud Platform Administrator | San Diego, CA, United States | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620263?utm_source=zapply) |
 | **LabCorp** | Database Administrator | NC Durham 10 Moore Drive | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---NC---Durham---10-Moore-Drive/Database-Administrator_2642647?utm_source=zapply) |
 | **CACI** | Red Team Operator | Remote | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Red-Team-Operator_335939?utm_source=zapply) |
@@ -250,8 +252,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Microsoft** | Cyber Security Threat Hunter - Incident Response | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138979?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Network | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/1d8d32aa-f108-402b-8769-f3f426126395?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Applications | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
-| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **SWBC** | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917-1?utm_source=zapply) |
+| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **Jabil** | Digital Forensics and Cyber Threat Hunt Specialist | St PetersburgTampa, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Digital-Forensics-and-Cyber-Threat-Hunt-Specialist_J2475008?utm_source=zapply) |
 | **Microsoft** | Technology Consultant , Cyber Security - CTJ - TS/SCI | Springfield, Virginia, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557075496?utm_source=zapply) |
 | **Amentum** | Cyber Security Engineer I | CO Grand Junction | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Grand-Junction/Cyber-Security-Engineer-I_R0177625?utm_source=zapply) |
@@ -274,12 +276,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HPE** | HPC/AI System Admin HW/SW Service Engineer Intern | All, Tennessee, United States... | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Tennessee-United-States-of-America/HPC-AI-System-Admin-HW-SW-Service-Engineer-Intern_1213404?utm_source=zapply) |
 | **Snorkel AI** | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?gh_jid=6275128004&utm_source=zapply) |
 | **General Atomics** | Intern - Information Technology Systems | San Diego, California | 4w | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234629&utm_source=zapply) |
+| **Monolithic Power Systems** | Security Analyst Intern | San Jose, CA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1?utm_source=zapply) |
 | **The Toro Company** | Information Technology Unified Communications Intern - The Toro Company | Bloomington, MN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713?utm_source=zapply) |
 | **Zoetis** | Information Technology Intern – Veterinary Medicine R&D & Commercial Genetics | Kalamazoo - Kilgore Road | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Kilgore-Road/Information-Technology-Intern---Veterinary-Medicine-R-D---Commercial-Genetics_JR00022062-2?utm_source=zapply) |
 | **Elanco** | Junior IT Engineer – Information Technology Intern (Summer 2027) | Indianapolis, IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1?utm_source=zapply) |
 | **Allison Transmission** | IT Security Analyst Internship - Summer 2027 | Indianapolis, IN | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295?utm_source=zapply) |
 | **Campbell Soup Company** | Information Technology Internship Program - Summer 2027 | USA - NJ - Camden | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193?utm_source=zapply) |
-| **Monolithic Power Systems** | Security Analyst Intern | San Jose, CA | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1?utm_source=zapply) |
 | **LPL Financial** | Intern 2027 - Cybersecurity Analyst | Fort MillCharlotte | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Cybersecurity_R-052919?utm_source=zapply) |
 | **Tencent** | IT Operations Intern | California-Palo Alto | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2?utm_source=zapply) |
 | **Hitachi** | Information Technology Internship | Holland, Michigan, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887?utm_source=zapply) |
@@ -396,7 +398,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 215 current opportunities from 115 companies**
+**🎯 217 current opportunities from 116 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
