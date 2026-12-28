@@ -16,8 +16,8 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-125-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-43-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/IT%20Jobs-115-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-38-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-63-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GDIT** | Network/System Administrator (Net/Sys Admin) I | USA CO Colorado Springs | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs/Network-System-Administrator--Net-Sys-Admin--I_RQ234321-1?utm_source=zapply) |
+| **GDIT** | Network/System Administrator (Net/Sys Admin) I | USA CO Colorado Springs | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs/Network-System-Administrator--Net-Sys-Admin--I_RQ234321-1?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
 | **Parsons** | Jr System Administrator | VA, Reston, R187348 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Reston/Jr-System-Administrator_R187348?utm_source=zapply) |
 | **D. E. Shaw** | Systems Administrator (New York) | New York | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/systems-administrator-new-york-2650?utm_source=zapply) |
@@ -92,10 +92,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | IT Systems Administrator | Cape Canaveral, FL | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8970044002?gh_jid=8970044002&utm_source=zapply) |
 | **BAE Systems** | Systems Administrator | Sterling, Virginia | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131176BR/Systems-Administrator?utm_source=zapply) |
 | **Anduril** | Systems Administrator | Costa Mesa, California, United... | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/andurilindustries/jobs/5160980007?gh_jid=5160980007&utm_source=zapply) |
-| **Accenture Federal Services** | Systems Administrator - SME | Chantilly, VA | 2026-10-14 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4721953006?gh_jid=4721953006&utm_source=zapply) |
 | **Voyager Technologies** | System Administrator | Denver Area, CO (Hybrid) | 2026-10-06 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4403057009?utm_source=zapply) |
 | **STR** | Classified Systems Administrator | Atlanta, GA | 2026-08-11 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4702291006?utm_source=zapply) |
-| **Accenture Federal Services** | Systems Administrator | Arlington, VA | 2026-08-07 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4702368006?gh_jid=4702368006&utm_source=zapply) |
 | **Accenture Federal Services** | Infrastructure Systems Administrator | Springfield, VA | 2026-07-09 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4695937006?gh_jid=4695937006&utm_source=zapply) |
 | **Anduril** | System Administrator (Active Clearance), Intelligence Systems | Reston, Virginia, United States | 2026-07-02 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/andurilindustries/jobs/5178011007?gh_jid=5178011007&utm_source=zapply) |
 
@@ -112,8 +110,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual Spanish | Atlanta, Georgia - USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514011008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Atlanta, Georgia - USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514029008?utm_source=zapply) |
-| **GDIT** | Help Desk Tech - DAYS - TS/SCI w/Polygraph | USA CO Colorado Springs | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1?utm_source=zapply) |
 | **Booz Allen Hamilton** | IT Specialist | Beale AFB, CA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beale-AFB-CA/IT-Specialist_R0255986?utm_source=zapply) |
+| **GDIT** | Help Desk Tech - DAYS - TS/SCI w/Polygraph | USA CO Colorado Springs | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs---8610-Explorer-Dr-COC036/Help-Desk-Tech---MIDS---TS-SCI-w-Polygraph_RQ233480-1?utm_source=zapply) |
 | **Aalyria** | IT Support Specialist | Washington, DC | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/aalyria-careers/jobs/8a76a852-0e19-4b7b-9dbe-56f840e760b6?utm_source=zapply) |
 | **GDIT** | Technical Help Desk Professional | USA LA Bossier City | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Technical-Help-Desk-Professional_RQ233666?utm_source=zapply) |
 | **Fresenius Medical Care** | IT Support Operator | Baja California, Tijuana, MEX | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Baja-California-Tijuana-MEX/IT-Support-Operator_R0274429?utm_source=zapply) |
@@ -131,11 +129,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Neighborly** | Help Desk Tech | Waco, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://neighborlybrands.wd1.myworkdayjobs.com/neighborly/job/Waco-TX/Help-Desk-Tech_JR0004201?utm_source=zapply) |
 | **Klaviyo** | IT Specialist | Boston, MA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003&utm_source=zapply) |
 | **CACI** | Enterprise Service Desk Analyst I | National Harbor, MD, US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/National-Harbor-MD-US/Enterprise-Service-Desk-Analyst-I_336069?utm_source=zapply) |
-| **Accenture Federal Services** | Service Desk Technician | Herndon, VA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4734553006?gh_jid=4734553006&utm_source=zapply) |
 | **Sony Interactive Entertainment** | IT Support Specialist (Contract) | CA | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6277269004?utm_source=zapply) |
-| **Accenture Federal Services** | Cloud Support Specialist | Suitland, MD | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006&utm_source=zapply) |
 | **Axon** | Technical Support Engineer I | Scottsdale, Arizona, United States | 2026-10-19 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8011724003?utm_source=zapply) |
 | **Accenture Federal Services** | Service Desk Support Specialist | Washington, DC | 2026-10-07 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4719963006?gh_jid=4719963006&utm_source=zapply) |
+| **Accenture Federal Services** | Service Desk Reporting Specialist | Washington, DC | 2026-10-07 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4719957006?gh_jid=4719957006&utm_source=zapply) |
 | **Verkada** | Technical Support Engineer - University Graduate 2027 | San Mateo, CA United States | 2026-09-08 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/verkada/jobs/5121488007?utm_source=zapply) |
 | **IXL Learning** | Associate IT Help Desk Specialist | San Mateo, CA | 2026-09-02 | [<img src="images/apply.png" width="100" alt="Apply">](https://www.ixl.com/company/jobs?gh_jid=8773437002&utm_source=zapply) |
 | **Sony Interactive Entertainment** | IT Support Coordinator (Contract Role) | CA | 2026-07-21 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6117397004?utm_source=zapply) |
@@ -172,7 +169,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Cloud Administrator -- AWS & Azure Cloud | Chantilly, VA, US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Chantilly-VA-US/Cloud-Administrator----AWS---Azure-Cloud_336287?utm_source=zapply) |
 | **Accenture Federal Services** | Junior Cloud Administrator | Hill AFB, UT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006&utm_source=zapply) |
 | **SpaceX** | Data Center Technician (TS/SCI) | Hawthorne, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002&utm_source=zapply) |
-| **CACI** | Cloud Administrator -- AWS and Azure Cloud | Chantilly, VA, US | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Chantilly-VA-US/Cloud-Administrator----AWS-and-Azure-Cloud_334209?utm_source=zapply) |
 | **CoreWeave** | Data Center Technician - Richmond, VA | Richmond, VA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4734457006=&board=coreweave&gh_jid=4734457006&utm_source=zapply) |
 | **CoreWeave** | Data Center Technician - Clarksville, VA | Clarksville, VA | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4733885006=&board=coreweave&gh_jid=4733885006&utm_source=zapply) |
 
@@ -208,7 +204,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BAE Systems** | IT Program Manager (SME) | Herndon, Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130831BR/IT-Program-Manager-SME?utm_source=zapply) |
 | **Cribl** | Incident Response Manager | New Jersey | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cribl/2870ec5a-f2b5-4108-9ea7-e374da25d5af?utm_source=zapply) |
 | **Microsoft** | Digital Security Specialist | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557139956?utm_source=zapply) |
-| **Booz Allen Hamilton** | Cybersecurity Analyst, Junior | Rome, NY | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Cybersecurity-Analyst--Junior_R0255518?utm_source=zapply) |
 | **BMO** | Cyber Security Data Protection Engineer (New or Recent Graduate) | Chicago, IL, USA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Cyber-Security-Data-Protection-Engineer--New-or-Recent-Graduate-_R260033013?utm_source=zapply) |
 | **CACI** | Cloud Database Administrator (CDA) | Sarasota FL US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/XMLNAME-1_331282?utm_source=zapply) |
 | **LLNL** | Computer Support Technician | Livermore, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017489746?utm_source=zapply) |
@@ -222,9 +217,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **SpaceX** | Supply Chain Planner, Information Technology | Memphis, TN | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8983724002?gh_jid=8983724002&utm_source=zapply) |
 | **Hearst** | IT Manager | Cincinnati, OH, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hearst/jobs/4489007009?utm_source=zapply) |
-| **Accenture Federal Services** | IT Cyber Specialist | Washington, DC | 2026-10-14 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4721795006?gh_jid=4721795006&utm_source=zapply) |
-| **Accenture Federal Services** | Business Application Administrator | Arlington, VA | 2026-10-14 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4721802006?gh_jid=4721802006&utm_source=zapply) |
-| **Accenture Federal Services** | AV Support Technician | Arlington, VA | 2026-09-18 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4714653006?gh_jid=4714653006&utm_source=zapply) |
+| **Accenture Federal Services** | SharePoint Configuration Specialist | Suitland, MD | 2026-03-18 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4664714006?gh_jid=4664714006&utm_source=zapply) |
 | **Avride** | IT Operations Specialist | Austin, Texas | 2025-10-20 | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/avride/jobs/4035727009?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -312,7 +305,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 125 current opportunities from 63 companies**
+**🎯 115 current opportunities from 63 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
