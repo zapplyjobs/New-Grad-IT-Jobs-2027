@@ -107,7 +107,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | ServiceNow Help Desk Support | Remote | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Help-Desk-Support_47462?utm_source=zapply) |
+| **Guidehouse** | ServiceNow Help Desk Support | Remote | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Help-Desk-Support_47462?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual Spanish | Atlanta, Georgia - USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514011008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Atlanta, Georgia - USA | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514029008?utm_source=zapply) |
@@ -183,7 +183,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Southwest Airlines** | NOC Command Center Manager | Dallas, TX | 6m | [<img src="images/apply.png" width="100" alt="Apply">](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/NOC-Command-Center-Manager_R-2026-75591?utm_source=zapply) |
+| **Southwest Airlines** | NOC Command Center Manager | Dallas, TX | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/NOC-Command-Center-Manager_R-2026-75591?utm_source=zapply) |
 | **Parsons** | IT Project Manager - HRIS Implementation - Gateway HTP Project | NY, New York, R186253 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/IT-Project-Manager---HRIS-Implementation---Gateway-HTP-Project_R186253?utm_source=zapply) |
 | **Parsons** | PMIS / IT Admin Support | NY, Syracuse, R185957 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-Syracuse/PMIS---IT-Admin-Support_R185957?utm_source=zapply) |
 | **Coherent Corp** | Storage & Backup Administrator | Saxonburg, PA, United States | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016808?utm_source=zapply) |
