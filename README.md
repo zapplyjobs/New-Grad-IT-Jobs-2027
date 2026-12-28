@@ -16,7 +16,7 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-124-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/IT%20Jobs-125-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
   <img src="https://img.shields.io/badge/General%20IT-43-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-63-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -73,10 +73,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Access Management Infrastructure Engineer-Junior | 6314 Remote/Teleworker US | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Access-Management-Infrastructure-Engineer-Junior_R-00197515?utm_source=zapply) |
 | **Sigma Defense** | 1742 - Junior System Administrator | Wahiawa, Hawaii | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://sigmadefense.workable.com/jobs/C2BD9E157C?utm_source=zapply) |
 | **SAIC** | Systems Administrator | Scott Afb, IL, United States | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620181?utm_source=zapply) |
-| **TSC** | Systems Administrator - Skillbridge | Huntsville, AL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Administrator---Skillbridge_JR3024?utm_source=zapply) |
 | **Raymond James Financial** | Automation System Administrator | Saint Petersburg, Florida -... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Automation-System-Administrator_R-0014336?utm_source=zapply) |
-| **Oracle** | System Administrator 1-IT | Kansas City, MO, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981?utm_source=zapply) |
+| **TSC** | Systems Administrator - Skillbridge | Huntsville, AL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Administrator---Skillbridge_JR3024?utm_source=zapply) |
 | **SAIC** | Storage Systems Administrator - SSB Watch | Fairfield, PA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619235?utm_source=zapply) |
+| **Oracle** | System Administrator 1-IT | Kansas City, MO, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981?utm_source=zapply) |
 | **Booz Allen Hamilton** | System Administrator | Belcamp, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Belcamp-MD/System-Integrator_R0255478?utm_source=zapply) |
 | **SAIC** | System Administrator | Scott Afb, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
 | **General Atomics** | SIL System Administrator Specialist | Poway, California | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237205&utm_source=zapply) |
@@ -122,11 +122,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LG Electronics** | IT Help Desk Specialist | Huntsville, AL | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/lgelectronics/jobs/5517545008?utm_source=zapply) |
 | **Sysco** | Associate Analyst, Service Desk Support - GSC - US | Sysco Corporate | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://wd5.myworkdaysite.com/syscocareers/job/Sysco-Corporate/Associate-Analyst--Service-Desk-Support---GSC---US_R279719?utm_source=zapply) |
 | **SAIC** | Service Desk Technician | Adelphi, MD, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620182?utm_source=zapply) |
-| **KION Group** | IT Support Specialist | Summerville, SC, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
 | **Amentum** | IT Support Technician | CA-Camarillo | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician--Temporary-_R0176655?utm_source=zapply) |
 | **Amentum** | IT Support Technician | CA-Camarillo | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CA-Camarillo/IT-Support-Technician_R0178705?utm_source=zapply) |
+| **KION Group** | IT Support Specialist | Summerville, SC, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Summerville-SC-United-States/IT-Support-Specialist_JR-0100482?utm_source=zapply) |
 | **Atlantic Health System** | IT Support Technician I Per Diem | Morristown, NJ, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34422?utm_source=zapply) |
 | **Leidos** | Computer Support Specialist | Suitland, MD | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Suitland-MD/Computer-Support-Specialist_R-00199270?utm_source=zapply) |
+| **SAIC** | Tier Two Technical Support | Aberdeen Proving Ground, MD,... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619645?utm_source=zapply) |
 | **Neighborly** | Help Desk Tech | Waco, TX | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://neighborlybrands.wd1.myworkdayjobs.com/neighborly/job/Waco-TX/Help-Desk-Tech_JR0004201?utm_source=zapply) |
 | **Klaviyo** | IT Specialist | Boston, MA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003&utm_source=zapply) |
 | **CACI** | Enterprise Service Desk Analyst I | National Harbor, MD, US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/National-Harbor-MD-US/Enterprise-Service-Desk-Analyst-I_336069?utm_source=zapply) |
@@ -217,8 +218,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Texas at Austin** | Junior Security Analyst | PICKLE RESEARCH | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Junior-Security-Analyst_R_00050413?utm_source=zapply) |
 | **Jabil** | Digital Forensics and Cyber Threat Hunt Specialist | St PetersburgTampa, FL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Digital-Forensics-and-Cyber-Threat-Hunt-Specialist_J2475008?utm_source=zapply) |
 | **Microsoft** | Technology Consultant , Cyber Security - CTJ - TS/SCI | Springfield, Virginia, United... | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557075496?utm_source=zapply) |
-| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **Amentum** | Cyber Security Engineer I | CO Grand Junction | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Grand-Junction/Cyber-Security-Engineer-I_R0177625?utm_source=zapply) |
+| **Trane Technologies** | ERP Database Administrator | Davidson North Carolina | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/ERP-Database-Administrator_JR-21231?utm_source=zapply) |
 | **SpaceX** | Supply Chain Planner, Information Technology | Memphis, TN | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8983724002?gh_jid=8983724002&utm_source=zapply) |
 | **Hearst** | IT Manager | Cincinnati, OH, United States | 1mo | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hearst/jobs/4489007009?utm_source=zapply) |
 | **Accenture Federal Services** | IT Cyber Specialist | Washington, DC | 2026-10-14 | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4721795006?gh_jid=4721795006&utm_source=zapply) |
@@ -311,7 +312,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 124 current opportunities from 63 companies**
+**🎯 125 current opportunities from 63 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
