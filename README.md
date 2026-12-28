@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Amentum** | NMAC System Administrator - NISSC 3 - PSFB | CO-Colorado Springs | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Colorado-Springs/NMAC-System-Administrator---NISSC-3---PSFB_R0179189?utm_source=zapply) |
+| **Amentum** | NMAC System Administrator - NISSC 3 - PSFB | CO-Colorado Springs | 54m | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-CO-Colorado-Springs/NMAC-System-Administrator---NISSC-3---PSFB_R0179189?utm_source=zapply) |
 | **GDIT** | Network/System Administrator (Net/Sys Admin) I | USA CO Colorado Springs | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-CO-Colorado-Springs/Network-System-Administrator--Net-Sys-Admin--I_RQ234321-1?utm_source=zapply) |
 | **BAE Systems** | System Administrator (After Hours) | Washington, District Of Columbia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129617BR/System-Administrator-After-Hours?utm_source=zapply) |
 | **Parsons** | Jr System Administrator | VA, Reston, R187348 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Reston/Jr-System-Administrator_R187348?utm_source=zapply) |
@@ -108,7 +108,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | ServiceNow Help Desk Support | Remote | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Help-Desk-Support_47462?utm_source=zapply) |
+| **Guidehouse** | ServiceNow Help Desk Support | Remote | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Help-Desk-Support_47462?utm_source=zapply) |
 | **GDIT** | DoS Technical Help Desk | USA TX El Paso | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TX-El-Paso/DoS-Technical-Help-Desk_RQ234586?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual Spanish | Atlanta, Georgia - USA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514011008?utm_source=zapply) |
 | **Geotab** | Technical Support Specialist - Bilingual French | Atlanta, Georgia - USA | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/geotab/jobs/5514029008?utm_source=zapply) |
@@ -166,7 +166,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vultr** | Data Center Technician (East Wenatchee, WA) | Wenatchee Data | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d2d6fe00-9377-420f-9e4a-6e7f16768011?utm_source=zapply) |
 | **Vultr** | Data Center Technician (Piscataway, NJ) | Piscataway, NJ | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/09ecce69-d7e4-444b-8926-270c762c3bfd?utm_source=zapply) |
 | **Vultr** | Data Center Technician (Kansas City) | Kansas City, MO | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d82021a2-23fb-4a03-9478-2b29fb588ddc?utm_source=zapply) |
-| **CoreWeave** | Data Center Technician - Cincinnati, OH | Cincinnati, OH | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4738259006=&board=coreweave&gh_jid=4738259006&utm_source=zapply) |
+| **CoreWeave** | Data Center Technician - Cincinnati, OH | Cincinnati, OH | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://coreweave.com/careers/job?4738259006=&board=coreweave&gh_jid=4738259006&utm_source=zapply) |
 | **CACI** | Cloud Administrator -- AWS & Azure Cloud | Chantilly, VA, US | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Chantilly-VA-US/Cloud-Administrator----AWS---Azure-Cloud_336287?utm_source=zapply) |
 | **Accenture Federal Services** | Junior Cloud Administrator | Hill AFB, UT | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006&utm_source=zapply) |
 | **SpaceX** | Data Center Technician (TS/SCI) | Hawthorne, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002&utm_source=zapply) |
@@ -183,8 +183,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Wash U** | Systems Support Coordinator - Office of University Registrar | Washington University Danforth | 57m | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Systems-Support-Coordinator---Office-of-University-Registrar_JR99436?utm_source=zapply) |
-| **Guidehouse** | ICAM Quality Assurance & Release Manager | VA McLean | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/ICAM-Quality-Assurance---Release-Manager_46909?utm_source=zapply) |
+| **Wash U** | Systems Support Coordinator - Office of University Registrar | Washington University Danforth | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Systems-Support-Coordinator---Office-of-University-Registrar_JR99436?utm_source=zapply) |
+| **Guidehouse** | ICAM Quality Assurance & Release Manager | VA McLean | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/ICAM-Quality-Assurance---Release-Manager_46909?utm_source=zapply) |
 | **Southwest Airlines** | NOC Command Center Manager | Dallas, TX | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/NOC-Command-Center-Manager_R-2026-75591?utm_source=zapply) |
 | **Parsons** | IT Project Manager - HRIS Implementation - Gateway HTP Project | NY, New York, R186253 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/IT-Project-Manager---HRIS-Implementation---Gateway-HTP-Project_R186253?utm_source=zapply) |
 | **Parsons** | PMIS / IT Admin Support | NY, Syracuse, R185957 | First seen 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-Syracuse/PMIS---IT-Admin-Support_R185957?utm_source=zapply) |
