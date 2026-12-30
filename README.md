@@ -110,7 +110,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 44m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
+| **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
 | **Omniscius Consulting** | IT Specialist | Fort Meade, MD | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist?utm_source=zapply) |
 | **Omniscius Consulting** | Help Desk Tier 1 | Annapolis Junction, MD | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/O7JwCWCHgc/Help-Desk-Tier-1?utm_source=zapply) |
 | **OmegaHires** | Microsoft 365 Migration Support Specialist | Dallas, TX | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://omegahires.applytojob.com/apply/DfVYGUtstm/Microsoft-365-Migration-Support-Specialist?utm_source=zapply) |
@@ -185,15 +185,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
-| **Armadin** | Red Team Operator, Applications | Remote | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
+| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
+| **Armadin** | Red Team Operator, Applications | Remote | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Infrastructure Administrator | Houston, TX | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/YSsL5cdmow/IT-Infrastructure-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Operations & Collaboration Coordinator | HOUSTON, TX | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/M461bIQRha/IT-Operations-Collaboration-Coordinator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Database Administrator | Houston, TX | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/aAdBpU3tgi/Database-Administrator?utm_source=zapply) |
 | **Bestgate Engineering** | Cleared Oracle Database Administrator | Annapolis Junction, MD | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://bestgateengineering.applytojob.com/apply/2WkxwrzGhS/Cleared-Oracle-Database-Administrator?utm_source=zapply) |
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/oTgCUFCDGU/DBA1Database-Administrator?utm_source=zapply) |
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/ZHD2ZpWud5/DBA1Database-Administrator?utm_source=zapply) |
-| **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
+| **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
