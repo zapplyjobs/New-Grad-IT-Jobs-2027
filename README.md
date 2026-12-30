@@ -16,7 +16,7 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-129-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/IT%20Jobs-130-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
   <img src="https://img.shields.io/badge/Systems%20Administration-44-2F81F7?style=flat&logo=briefcase" height="30" alt="Systems Administration">
   <img src="https://img.shields.io/badge/Companies-64-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -110,7 +110,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GDIT** | Tier-1 Network Monitor/Help Desk Support | USA VA Langley AFB | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Langley-AFB/Tier-1-Network-Monitor-Help-Desk-Support_RQ234763-1?utm_source=zapply) |
+| **GDIT** | Tier-1 Network Monitor/Help Desk Support | USA VA Langley AFB | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Langley-AFB/Tier-1-Network-Monitor-Help-Desk-Support_RQ234763-1?utm_source=zapply) |
 | **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
 | **Omniscius Consulting** | IT Specialist | Fort Meade, MD | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist?utm_source=zapply) |
 | **Omniscius Consulting** | Help Desk Tier 1 | Annapolis Junction, MD | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/O7JwCWCHgc/Help-Desk-Tier-1?utm_source=zapply) |
@@ -185,8 +185,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
-| **Armadin** | Red Team Operator, Applications | Remote | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
+| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
+| **Armadin** | Red Team Operator, Applications | Remote | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Infrastructure Administrator | Houston, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/YSsL5cdmow/IT-Infrastructure-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Operations & Collaboration Coordinator | HOUSTON, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/M461bIQRha/IT-Operations-Collaboration-Coordinator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Database Administrator | Houston, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/aAdBpU3tgi/Database-Administrator?utm_source=zapply) |
@@ -203,6 +203,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Southwest Airlines** | NOC Command Center Manager | Dallas, TX | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/NOC-Command-Center-Manager_R-2026-75591?utm_source=zapply) |
 | **GDIT** | Cybersecurity Analyst | USA OK Oklahoma City | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-OK-Oklahoma-City/Cybersecurity-Analyst_RQ232220?utm_source=zapply) |
 | **Guidehouse** | ICAM Quality Assurance & Release Manager | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/ICAM-Quality-Assurance---Release-Manager_46909?utm_source=zapply) |
+| **Parsons** | IT Project Manager - HRIS Implementation - Gateway HTP Project | NY, New York, R186253 | First seen 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/IT-Project-Manager---HRIS-Implementation---Gateway-HTP-Project_R186253?utm_source=zapply) |
 | **Parsons** | PMIS / IT Admin Support | NY, Syracuse, R185957 | First seen 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-Syracuse/PMIS---IT-Admin-Support_R185957?utm_source=zapply) |
 | **LLNL** | Mission Partner Sites IT Operations Associate  - ACTIVE SECURITY CLEARANCE REQUIRED | Livermore, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017609516?utm_source=zapply) |
 | **SAIC** | Cybersecurity Specialist | Quantico, VA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620234?utm_source=zapply) |
@@ -311,7 +312,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 129 current opportunities from 64 companies**
+**🎯 130 current opportunities from 64 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
