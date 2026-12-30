@@ -167,7 +167,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
+| **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
