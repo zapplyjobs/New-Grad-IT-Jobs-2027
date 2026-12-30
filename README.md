@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-98-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/IT%20Jobs-97-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
   <img src="https://img.shields.io/badge/General%20IT-38-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
-  <img src="https://img.shields.io/badge/Companies-57-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-56-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -137,7 +137,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ByteDance** | Network Engineer Graduate (Physical Network Infra) - 2027 Start | San Jose, California | First seen 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670285027366291717?utm_source=zapply) |
 | **ByteDance** | Network Engineer Graduate (Physical Network Infra) - 2027 Start | Seattle, Washington | First seen 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670285492619266309?utm_source=zapply) |
 | **Boeing** | Entry Level Command and Data Handling Network Engineer (Autonomous Navigation Systems) | USA - El Segundo, CA | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-Level-Command-and-Data-Handling-Network-Engineer--Autonomous-Navigation-Systems-_JR2026530181-1?utm_source=zapply) |
-| **Akamai Technologies** | Network Administrator | United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -149,7 +148,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **SpaceX** | Data Center Technician | Bastrop, TX | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002&utm_source=zapply) |
+| **SpaceX** | Data Center Technician | Bastrop, TX | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002&utm_source=zapply) |
 | **Vultr** | Data Center Technician (East Wenatchee, WA) | Wenatchee Data | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d2d6fe00-9377-420f-9e4a-6e7f16768011?utm_source=zapply) |
 | **Vultr** | Data Center Technician (Piscataway, NJ) | Piscataway, NJ | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/09ecce69-d7e4-444b-8926-270c762c3bfd?utm_source=zapply) |
 | **Vultr** | Data Center Technician (Kansas City) | Kansas City, MO | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Vultr/d82021a2-23fb-4a03-9478-2b29fb588ddc?utm_source=zapply) |
@@ -168,8 +167,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Guidehouse** | Cybersecurity Consultant | VA McLean | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
-| **Guidehouse** | Cybersecurity Consultant | VA McLean | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
+| **Guidehouse** | Cybersecurity Consultant | VA McLean | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
+| **Guidehouse** | Cybersecurity Consultant | VA McLean | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
 | **Boeing** | Cloud Platform Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Platform-Administrator--Mid-Level--Senior-or-Lead-_JR2026507044?utm_source=zapply) |
@@ -291,7 +290,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 98 current opportunities from 57 companies**
+**🎯 97 current opportunities from 56 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
