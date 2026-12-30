@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Harvard University** | Research Infrastructure System Administrator | Boston, MA | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886?utm_source=zapply) |
+| **Harvard University** | Research Infrastructure System Administrator | Boston, MA | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Systems Administrator | Houston, TX | First seen 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/W24hPPHLCy/Systems-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT System Administrator -  IB4 | Houston, TX | First seen 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/z1wdjG6qrC/IT-System-Administrator--IB4?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT System Administrator | Houston, TX | First seen 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/jz1TFcnfwf/IT-System-Administrator?utm_source=zapply) |
@@ -186,8 +186,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Booz Allen Hamilton** | Cyber Threat Hunter | McLean, VA | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Cyber-Threat-Hunter_R0251871?utm_source=zapply) |
-| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
+| **Booz Allen Hamilton** | Cyber Threat Hunter | McLean, VA | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Cyber-Threat-Hunter_R0251871?utm_source=zapply) |
+| **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Applications | Remote | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Infrastructure Administrator | Houston, TX | First seen 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/YSsL5cdmow/IT-Infrastructure-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Operations & Collaboration Coordinator | HOUSTON, TX | First seen 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/M461bIQRha/IT-Operations-Collaboration-Coordinator?utm_source=zapply) |
