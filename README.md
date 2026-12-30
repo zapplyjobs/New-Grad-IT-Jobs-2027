@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Harvard University** | Research Infrastructure System Administrator | Boston, MA | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886?utm_source=zapply) |
+| **Harvard University** | Research Infrastructure System Administrator | Boston, MA | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Systems Administrator | Houston, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/W24hPPHLCy/Systems-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT System Administrator -  IB4 | Houston, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/z1wdjG6qrC/IT-System-Administrator--IB4?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT System Administrator | Houston, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/jz1TFcnfwf/IT-System-Administrator?utm_source=zapply) |
@@ -110,8 +110,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GDIT** | Tier-1 Network Monitor/Help Desk Support | USA VA Langley AFB | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Langley-AFB/Tier-1-Network-Monitor-Help-Desk-Support_RQ234763-1?utm_source=zapply) |
-| **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
+| **GDIT** | Service Desk Support Analyst | USA LA Bossier City | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Service-Desk-Support-Analyst_RQ234594-1?utm_source=zapply) |
+| **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
 | **Omniscius Consulting** | IT Specialist | Fort Meade, MD | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist?utm_source=zapply) |
 | **Omniscius Consulting** | Help Desk Tier 1 | Annapolis Junction, MD | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/O7JwCWCHgc/Help-Desk-Tier-1?utm_source=zapply) |
 | **OmegaHires** | Microsoft 365 Migration Support Specialist | Dallas, TX | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://omegahires.applytojob.com/apply/DfVYGUtstm/Microsoft-365-Migration-Support-Specialist?utm_source=zapply) |
