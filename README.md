@@ -184,7 +184,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Parsons** | System Admin - Tier 2&3 Support - Hudson Valley Tunnel | NY, New York, R190061 | First seen 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/System-Admin---Tier-2-3-Support---Hudson-Valley-Tunnel_R190061?utm_source=zapply) |
+| **Parsons** | System Admin - Tier 2&3 Support - Hudson Valley Tunnel | NY, New York, R190061 | First seen 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/System-Admin---Tier-2-3-Support---Hudson-Valley-Tunnel_R190061?utm_source=zapply) |
 | **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
 | **Armadin** | Red Team Operator, Applications | Remote | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/armadin/3519ebc7-1a13-4ba7-96ba-3604080099c1?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT Infrastructure Administrator | Houston, TX | First seen 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/YSsL5cdmow/IT-Infrastructure-Administrator?utm_source=zapply) |
