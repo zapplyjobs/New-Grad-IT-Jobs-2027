@@ -16,8 +16,8 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-124-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/Systems%20Administration-42-2F81F7?style=flat&logo=briefcase" height="30" alt="Systems Administration">
+  <img src="https://img.shields.io/badge/IT%20Jobs-125-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-43-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-59-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -86,8 +86,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sigma Defense** | 1742 - Junior System Administrator | Wahiawa, Hawaii | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://sigmadefense.workable.com/jobs/C2BD9E157C?utm_source=zapply) |
 | **SAIC** | Systems Administrator | Scott Afb, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620181?utm_source=zapply) |
 | **TSC** | Systems Administrator - Skillbridge | Huntsville, AL | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Administrator---Skillbridge_JR3024?utm_source=zapply) |
-| **SAIC** | Storage Systems Administrator - SSB Watch | Fairfield, PA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619235?utm_source=zapply) |
 | **Oracle** | System Administrator 1-IT | Kansas City, MO, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981?utm_source=zapply) |
+| **SAIC** | Storage Systems Administrator - SSB Watch | Fairfield, PA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619235?utm_source=zapply) |
 | **SAIC** | System Administrator | Scott Afb, IL, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620168?utm_source=zapply) |
 | **AppLovin** | System Administrator / IT Operations | Palo Alto, CA | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006&utm_source=zapply) |
 | **Hudl** | Order Management System Administrator | Austin, TX, United States | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8444974?utm_source=zapply) |
@@ -108,8 +108,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GDIT** | Service Desk Support Analyst | USA LA Bossier City | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Service-Desk-Support-Analyst_RQ234594-1?utm_source=zapply) |
 | **Parallel Web Systems** | Help Desk Admin | San Francisco or Palo Alto | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/parallel/b976ec6e-edc0-4b26-94bf-cd621a552df6?utm_source=zapply) |
+| **GDIT** | Service Desk Support Analyst | USA LA Bossier City | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-LA-Bossier-City/Service-Desk-Support-Analyst_RQ234594-1?utm_source=zapply) |
 | **Omniscius Consulting** | IT Specialist | Fort Meade, MD | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/SmsWjI8gco/IT-Specialist?utm_source=zapply) |
 | **Omniscius Consulting** | Help Desk Tier 1 | Annapolis Junction, MD | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/O7JwCWCHgc/Help-Desk-Tier-1?utm_source=zapply) |
 | **OmegaHires** | Microsoft 365 Migration Support Specialist | Dallas, TX | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://omegahires.applytojob.com/apply/DfVYGUtstm/Microsoft-365-Migration-Support-Specialist?utm_source=zapply) |
@@ -189,14 +189,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/ZHD2ZpWud5/DBA1Database-Administrator?utm_source=zapply) |
 | **CACI** | Information Technology Modernization Subject Matter Expert (SME) | Washington, DC, US | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Information-Technology-Modernization-Subject-Matter-Expert--SME-_336530?utm_source=zapply) |
 | **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
+| **Guidehouse** | Cybersecurity Consultant | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
+| **Guidehouse** | Cybersecurity Consultant | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
 | **Boeing** | Cloud Platform Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Platform-Administrator--Mid-Level--Senior-or-Lead-_JR2026507044?utm_source=zapply) |
-| **Guidehouse** | Cybersecurity Consultant | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
-| **GDIT** | Cybersecurity Analyst | USA OK Oklahoma City | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-OK-Oklahoma-City/Cybersecurity-Analyst_RQ232220?utm_source=zapply) |
 | **SAIC** | Database Administrator | Washington, DC, United States | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620351?utm_source=zapply) |
+| **GDIT** | Cybersecurity Analyst | USA OK Oklahoma City | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-OK-Oklahoma-City/Cybersecurity-Analyst_RQ232220?utm_source=zapply) |
+| **Guidehouse** | ICAM Quality Assurance & Release Manager | VA McLean | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/ICAM-Quality-Assurance---Release-Manager_46909?utm_source=zapply) |
 | **Southwest Airlines** | NOC Command Center Manager | Dallas, TX | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/NOC-Command-Center-Manager_R-2026-75591?utm_source=zapply) |
 | **Wash U** | Systems Support Coordinator - Office of University Registrar | Washington University Danforth | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Danforth-Campus/Systems-Support-Coordinator---Office-of-University-Registrar_JR99436?utm_source=zapply) |
-| **Guidehouse** | ICAM Quality Assurance & Release Manager | VA McLean | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/ICAM-Quality-Assurance---Release-Manager_46909?utm_source=zapply) |
 | **Parsons** | IT Project Manager - HRIS Implementation - Gateway HTP Project | NY, New York, R186253 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-New-York/IT-Project-Manager---HRIS-Implementation---Gateway-HTP-Project_R186253?utm_source=zapply) |
 | **Parsons** | PMIS / IT Admin Support | NY, Syracuse, R185957 | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---NY-Syracuse/PMIS---IT-Admin-Support_R185957?utm_source=zapply) |
 | **Booz Allen Hamilton** | Cyber Threat Specialist | Peterson AFB, CO | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Peterson-AFB-CO/Cyber-Threat-Specialist_R0255879?utm_source=zapply) |
@@ -212,7 +213,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vertiv** | IT Project Specialist (Associate) – ERP & Manufacturing | Westerville, OH, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284744?utm_source=zapply) |
 | **Vertiv** | IT Project Manager – ERP & Manufacturing | Westerville, OH, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285457?utm_source=zapply) |
 | **CACI** | Red Team Operator | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Red-Team-Operator_335939?utm_source=zapply) |
-| **Guidehouse** | Power Platform Consultant | VA, McLean | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
 | **BAE Systems** | IT Project Manager | Sterling, Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131313BR/IT-Project-Manager?utm_source=zapply) |
 | **BAE Systems** | IT Program Manager (SME) | Herndon, Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130831BR/IT-Program-Manager-SME?utm_source=zapply) |
 | **Cribl** | Incident Response Manager | New Jersey | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cribl/2870ec5a-f2b5-4108-9ea7-e374da25d5af?utm_source=zapply) |
@@ -307,7 +307,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 124 current opportunities from 59 companies**
+**🎯 125 current opportunities from 59 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
