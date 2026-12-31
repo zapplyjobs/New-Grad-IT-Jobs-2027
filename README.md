@@ -16,8 +16,8 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-128-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/General%20IT-44-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
+  <img src="https://img.shields.io/badge/IT%20Jobs-127-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/General%20IT-43-2F81F7?style=flat&logo=briefcase" height="30" alt="General IT">
   <img src="https://img.shields.io/badge/Companies-62-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -191,7 +191,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/oTgCUFCDGU/DBA1Database-Administrator?utm_source=zapply) |
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/ZHD2ZpWud5/DBA1Database-Administrator?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
-| **Guidehouse** | Cybersecurity Consultant | VA McLean | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
 | **Boeing** | Cloud Platform Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Platform-Administrator--Mid-Level--Senior-or-Lead-_JR2026507044?utm_source=zapply) |
 | **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
@@ -215,6 +214,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vertiv** | IT Project Manager – ERP & Manufacturing | Westerville, OH, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285457?utm_source=zapply) |
 | **SAIC** | Cloud Platform Administrator | San Diego, CA, United States | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620263?utm_source=zapply) |
 | **CACI** | Red Team Operator | Remote | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Red-Team-Operator_335939?utm_source=zapply) |
+| **Guidehouse** | Power Platform Consultant | VA, McLean | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Power-Platform-Consultant_47670?utm_source=zapply) |
 | **BAE Systems** | IT Project Manager | Sterling, Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131313BR/IT-Project-Manager?utm_source=zapply) |
 | **BAE Systems** | IT Program Manager (SME) | Herndon, Virginia | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130831BR/IT-Program-Manager-SME?utm_source=zapply) |
 | **Cribl** | Incident Response Manager | New Jersey | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cribl/2870ec5a-f2b5-4108-9ea7-e374da25d5af?utm_source=zapply) |
@@ -310,7 +310,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 128 current opportunities from 62 companies**
+**🎯 127 current opportunities from 62 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
