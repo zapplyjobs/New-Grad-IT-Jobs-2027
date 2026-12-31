@@ -16,7 +16,7 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-124-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/IT%20Jobs-125-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
   <img src="https://img.shields.io/badge/Systems%20Administration-43-2F81F7?style=flat&logo=briefcase" height="30" alt="Systems Administration">
   <img src="https://img.shields.io/badge/Companies-59-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -189,6 +189,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/oTgCUFCDGU/DBA1Database-Administrator?utm_source=zapply) |
 | **Wyetech** | DBA1-Database Administrator | Laurel, MD | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/ZHD2ZpWud5/DBA1Database-Administrator?utm_source=zapply) |
 | **Tesla** | IT Applications Support Technician, Factory Software | Fremont, CA, United States | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289250?utm_source=zapply) |
+| **Leidos** | Cyber Operations Watch Specialist | Odenton, MD | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Cyber-Operations-Watch-Specialist_R-00199991?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44625?utm_source=zapply) |
 | **Guidehouse** | Cybersecurity Consultant | VA McLean | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Cybersecurity-Consultant_44627?utm_source=zapply) |
 | **Boeing** | Cloud Infrastructure Administrator (Mid-Level, Senior or Lead) **Sign on Bonus Potential** | Berkeley, MO | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Infrastructure-Administrator--Mid-Level--Senior-or-Lead-_JR2026507042?utm_source=zapply) |
@@ -306,7 +307,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 124 current opportunities from 59 companies**
+**🎯 125 current opportunities from 59 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
