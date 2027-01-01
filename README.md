@@ -16,9 +16,9 @@
 <p align="center">🚀 IT, systems administration, and networking jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IT%20Jobs-118-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
-  <img src="https://img.shields.io/badge/Systems%20Administration-41-2F81F7?style=flat&logo=briefcase" height="30" alt="Systems Administration">
-  <img src="https://img.shields.io/badge/Companies-56-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/IT%20Jobs-119-3FB950?style=flat&logo=briefcase" height="30" alt="IT Jobs">
+  <img src="https://img.shields.io/badge/Systems%20Administration-42-2F81F7?style=flat&logo=briefcase" height="30" alt="Systems Administration">
+  <img src="https://img.shields.io/badge/Companies-57-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GDIT** | Junior Systems Administrator - Active TS/SCI Required | VA Bluemont | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Bluemont/Junior-Systems-Administrator---Active-TS-SCI-Required_RQ234753-1?utm_source=zapply) |
+| **Eurofins** | IT Systems Administrator | St. Louis, MO | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169556209?utm_source=zapply) |
+| **GDIT** | Junior Systems Administrator - Active TS/SCI Required | VA Bluemont | 36m | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Bluemont/Junior-Systems-Administrator---Active-TS-SCI-Required_RQ234753-1?utm_source=zapply) |
 | **Harvard University** | Research Infrastructure System Administrator | Boston, MA | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Systems Administrator | Houston, TX | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/W24hPPHLCy/Systems-Administrator?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | IT System Administrator -  IB4 | Houston, TX | First seen 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/z1wdjG6qrC/IT-System-Administrator--IB4?utm_source=zapply) |
@@ -301,7 +302,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 118 current opportunities from 56 companies**
+**🎯 119 current opportunities from 57 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
